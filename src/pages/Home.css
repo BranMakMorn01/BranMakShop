@@ -1,0 +1,252 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #e7f3ef 0%, #f3f8f6 60%, #dceee8 100%);
+  border: 1px solid #d4e7e0;
+  border-radius: 22px;
+  padding: 40px 44px 28px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #ffffff;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  font-size: 2.35rem;
+  line-height: 1.18;
+  margin-bottom: 14px;
+  color: var(--text-main);
+}
+
+.hero-content p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 520px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s;
+}
+
+.hero-btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.hero-btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-showcase-img {
+  max-height: 250px;
+  width: auto;
+  border-radius: 16px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hero-trust-row {
+  grid-column: 1 / -1;
+  border-top: 1px solid #d3e5df;
+  padding-top: 18px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.trust-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+}
+
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.section-kicker {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.section-header h2 {
+  font-size: 1.55rem;
+  color: var(--text-main);
+}
+
+.section-link {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.home-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.home-cat-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.home-cat-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+
+.home-cat-img-box {
+  height: 95px;
+  background-color: #f4f7f6;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-cat-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-cat-card span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.promo-banner {
+  background: linear-gradient(120deg, #e5f2ed 0%, #cfe6de 100%);
+  border-radius: 20px;
+  padding: 36px 40px;
+}
+
+.promo-text {
+  max-width: 560px;
+}
+
+.promo-text h2 {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+
+.promo-text p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .home-categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    grid-template-columns: 1fr;
+    padding: 28px 22px;
+  }
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .home-categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

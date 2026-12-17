@@ -1,0 +1,36 @@
+:root {
+  --primary: #146c53;
+  --primary-hover: #0f5440;
+  --primary-light: #e8f3ef;
+  --dark-footer: #112a24;
+  --bg-page: #f7f9f8;
+  --bg-card: #ffffff;
+  --text-main: #1a2421;
+  --text-muted: #64746f;
+  --border-color: #e2eae7;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
